@@ -12,6 +12,8 @@ The ultimate terminal adventure game, written in Java.
 - Incorporate planning + design (iteratively) as we code
 - Story + setting matter
 - Keep iterating and looping back
+- **Introduce features gradually.** As player delves deeper, he sees more
+  features and special effects: color, lighting, explosions, magic, etc.
 
 ## The Story
 
